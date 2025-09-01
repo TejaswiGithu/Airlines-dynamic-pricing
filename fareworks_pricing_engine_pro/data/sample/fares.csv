@@ -1,0 +1,6 @@
+fare_id,origin,destination,cabin,base_fare,currency,market,advance_purchase_days,fare_group_code,fare_category_code
+1,ORD,EWR,ECONOMY,120,USD,DOM,21,ECON_A,LEIS
+2,ORD,LHR,BUSINESS,850,USD,INTL,30,BIZ_A,PREM
+3,SFO,LAX,FLEX,95,USD,DOM,10,FLEX_A,LEIS
+4,IAH,DEL,PREMIUM,400,USD,INTL,25,PREM_A,PREM
+5,BOS,JFK,ECONOMY,80,EUR,DOM,5,ECON_B,LEIS

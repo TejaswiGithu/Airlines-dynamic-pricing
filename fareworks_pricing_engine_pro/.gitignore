@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+data/sample/output_*.csv
+dist/
+build/
+.coverage
+.htmlcov/

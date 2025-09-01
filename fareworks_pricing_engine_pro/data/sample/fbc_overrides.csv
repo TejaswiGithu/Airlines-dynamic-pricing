@@ -1,0 +1,6 @@
+fare_group_code,adj_type,value
+ECON_A,pct,0.05
+BIZ_A,abs,50
+FLEX_A,pct,0.02
+PREM_A,pct,0.04
+ECON_B,abs,5

@@ -1,0 +1,4 @@
+condition_key,condition_val,amount,currency,applies_to
+market,INTL,25,USD,INTL
+cabin,BUSINESS,30,USD,ALL
+cabin,PREMIUM,10,USD,ALL

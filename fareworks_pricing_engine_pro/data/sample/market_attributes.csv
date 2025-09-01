@@ -1,0 +1,6 @@
+origin,destination,market,min_fare_usd,max_fare_usd,is_competitive
+ORD,EWR,DOM,100,300,1
+ORD,LHR,INTL,600,2000,1
+SFO,LAX,DOM,70,250,0
+IAH,DEL,INTL,350,2500,1
+BOS,JFK,DOM,60,180,1
